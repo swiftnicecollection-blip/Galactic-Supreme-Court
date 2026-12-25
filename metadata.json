@@ -1,0 +1,6 @@
+{
+  "name": "Galactic Supreme Court: The Cosmos v. Planet Earth",
+  "description": "An Ace Attorney-style interactive orbital courtroom game backed by real astrophysics, procedural SVG characters, Web Audio synthesis, and downloadable PNG verdict certificates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
